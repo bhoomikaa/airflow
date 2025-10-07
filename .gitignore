@@ -1,0 +1,13 @@
+__pycache__/
+logs/
+plugins/__pycache__/
+.env
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite
+*.log
+__init__.py
+dags/__pycache__/
+
